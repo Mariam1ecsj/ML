@@ -1,0 +1,70 @@
+# ---- Data (keep local) ----
+data/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.zip
+*.gz
+*.tar
+
+# ---- Trained models / artifacts ----
+models/
+*.pkl
+*.pickle
+*.joblib
+*.sav
+*.pt
+*.pth
+*.onnx
+*.keras
+mlruns/
+wandb/
+lightning_logs/
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ---- Secrets / local config ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+
+# ---- Python cache / build ----
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Logs / temp ----
+*.log
+logs/
+tmp/
