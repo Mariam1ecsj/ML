@@ -3,9 +3,6 @@
 Predict whether an industrial machine will fail, and what type of failure it will be, from its sensor readings.
 
 All the work is in one Jupyter notebook: [Predictive_maintenance.ipynb](Predictive_maintenance.ipynb). It runs the full workflow: data exploration, data cleaning, model training, comparing the models, and a discussion of what the results mean for the business.
-
-**Contributor:** Birhane
-
 ---
 
 ## Why this matters
